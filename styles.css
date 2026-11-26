@@ -89,6 +89,8 @@ body {
     position: absolute;
     bottom: 0;
     align-self: center;
+    margin-left: 1em;
+    margin-right: 1em;
 }
 
 button {
